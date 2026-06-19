@@ -77,7 +77,6 @@ My work is about moving from manual coordination to AI-assisted, interoperable o
 ## Writing and contact
 
 - Website / blog: [mariohealthbits.dev](https://mariohealthbits.dev)
-- Company site: [softmedic.cl](https://www.softmedic.cl)
 - X / Twitter: [@marioHealthBits](https://x.com/marioHealthBits)
 - GitHub: [@marioSoftmedic](https://github.com/marioSoftmedic)
 
