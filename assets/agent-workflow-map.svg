@@ -1,0 +1,79 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AI agent workflow map</title>
+  <desc id="desc">A sanitized workflow map showing how conversations become structured intents, tool calls, human approvals and auditable responses.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#64748b"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="620" rx="24" fill="url(#grid)"/>
+
+  <text x="60" y="66" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui" font-size="30" font-weight="800">Agent workflow pattern</text>
+  <text x="60" y="98" fill="#94a3b8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Used across healthcare, tourism, restaurants, labs and internal builder tools</text>
+
+  <path d="M206 236 H322" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M478 236 H594" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 236 H866" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M986 292 C986 382 830 420 640 420" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M560 420 H438" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M322 420 C226 420 166 358 166 298" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="78" y="170" width="160" height="126" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="158" y="210" text-anchor="middle" fill="#e0f2fe" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Channel</text>
+    <text x="158" y="238" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">WhatsApp · web</text>
+    <text x="158" y="264" text-anchor="middle" fill="#67e8f9" font-family="JetBrains Mono, monospace" font-size="11">human language</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="322" y="170" width="176" height="126" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+    <text x="410" y="210" text-anchor="middle" fill="#dcfce7" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Extraction</text>
+    <text x="410" y="238" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">intent · entities</text>
+    <text x="410" y="264" text-anchor="middle" fill="#86efac" font-family="JetBrains Mono, monospace" font-size="11">structured request</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="594" y="170" width="176" height="126" rx="16" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="682" y="210" text-anchor="middle" fill="#ede9fe" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Tool use</text>
+    <text x="682" y="238" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">APIs · DB · docs</text>
+    <text x="682" y="264" text-anchor="middle" fill="#c4b5fd" font-family="JetBrains Mono, monospace" font-size="11">real operations</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="866" y="170" width="176" height="126" rx="16" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="954" y="210" text-anchor="middle" fill="#fef3c7" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Decision</text>
+    <text x="954" y="238" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">approve · escalate</text>
+    <text x="954" y="264" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="11">human-in-loop</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="488" y="354" width="224" height="126" rx="16" fill="#0f172a" stroke="#fb7185" stroke-width="1.5"/>
+    <text x="600" y="394" text-anchor="middle" fill="#ffe4e6" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Audit trail</text>
+    <text x="600" y="422" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">logs · evidence · status</text>
+    <text x="600" y="448" text-anchor="middle" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="11">accountability layer</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="244" y="354" width="176" height="126" rx="16" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="332" y="394" text-anchor="middle" fill="#ccfbf1" font-family="Inter, ui-sans-serif" font-size="17" font-weight="800">Response</text>
+    <text x="332" y="422" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">clear next step</text>
+    <text x="332" y="448" text-anchor="middle" fill="#5eead4" font-family="JetBrains Mono, monospace" font-size="11">back to the user</text>
+  </g>
+
+  <g>
+    <rect x="88" y="528" width="1024" height="52" rx="14" fill="#020617" opacity="0.75" stroke="#334155"/>
+    <text x="600" y="560" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">The agent is not the product. The operating loop is the product.</text>
+  </g>
+</svg>

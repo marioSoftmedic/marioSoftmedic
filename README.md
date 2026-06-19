@@ -1,38 +1,44 @@
 <p align="center">
-  <img src="./assets/github-banner.svg" alt="Mario Inostroza — AI-native healthcare infrastructure from Patagonia" width="100%" />
+  <img src="./assets/github-banner.svg" alt="Mario Inostroza — AI builder, healthtech and Patagonia automation" width="100%" />
 </p>
 
 # Hi, I'm Mario Inostroza 👋
 
-**I build AI-native healthcare infrastructure from Patagonia.**  
-Founder-builder working at the intersection of clinical workflows, health data, interoperability, and applied AI for Latin America.
+**Software Engineer & AI Builder from Puerto Natales, Patagonia.**  
+I build applied AI, health-data infrastructure, and automation systems for real-world clinical, scientific, tourism, and local-business workflows.
 
-**Construyo infraestructura digital e IA aplicada para salud desde la Patagonia.**  
-Trabajo conectando flujos clínicos, datos de salud, interoperabilidad y automatización para laboratorios, clínicas y equipos de salud.
+**Ingeniero de software y builder de IA desde Puerto Natales, Patagonia.**  
+Construyo sistemas de IA aplicada, infraestructura de datos en salud y automatización para operaciones reales: salud, laboratorios, turismo y pymes locales.
 
 ---
 
-## What I'm building
+## Portfolio map
 
 <p align="center">
-  <img src="./assets/healthtech-system-map.svg" alt="Healthtech system map: chat, clinical workflows, data, interoperability and AI agents" width="100%" />
+  <img src="./assets/portfolio-map.svg" alt="Portfolio map: healthtech, AI agents, Patagonia SMEs, lab systems, and builder infrastructure" width="100%" />
 </p>
 
-| Area | Focus | Why it matters |
+| Theme | What I build | Public-safe examples |
 |---|---|---|
-| **Examya** | AI assistants for healthcare communication and workflows | Turns fragmented chat and manual coordination into auditable clinical operations. |
-| **Fhirex** | Interoperability and health data infrastructure | Helps healthcare teams move toward structured, connected, FHIR-ready systems. |
-| **Open health data** | Public datasets and developer tools | Makes healthcare information easier to search, integrate and automate. |
-| **mariohealthbits.dev** | Writing about AI, healthtech and building | Documents lessons from the field: product, infrastructure, automation and healthcare. |
+| **Healthtech & interoperability** | Medical exam workflows, health-data catalogs, FHIR-ready systems, compliance-aware architecture. | FONASA MLE Open, Examya/Fhirex case studies, health interoperability writing. |
+| **AI agents for operations** | WhatsApp-first assistants that connect conversations with tools, databases, calendars and human approval. | Clinical workflows, tourism reservations, restaurant/service automation. |
+| **Patagonia SME automation** | Practical automation for businesses operating with distance, seasonality, small teams and high response-time pressure. | Estepa/Huillín, hospitality workflows, local SME AI education. |
+| **Scientific & lab systems** | Digital traceability, reporting, and molecular diagnostic/bio-vigilance workflows. | qPCR/RT-qPCR operations, territorial monitoring concepts, lab-as-API thinking. |
+| **Builder infrastructure** | Personal knowledge systems, publishing pipelines, monitoring tools and agent review protocols. | mariohealthbits.dev, AI quota tools, Cotocha/digital brain concepts. |
 
 ---
 
-## Current focus
+## System pattern I keep using
 
-- 🧠 **AI agents for healthcare workflows** — from WhatsApp conversations to structured operational systems.
-- 🔗 **Healthcare interoperability** — FHIR, clinical data flows, auditability and practical integration patterns.
-- 🧪 **Laboratory and diagnostic automation** — reducing operational bottlenecks through software and AI.
-- 🌎 **LatAm healthtech infrastructure** — building useful systems from real constraints, not from slideware.
+<p align="center">
+  <img src="./assets/agent-workflow-map.svg" alt="Agent workflow map: channel, extraction, tools, human approval, audit trail and response" width="100%" />
+</p>
+
+```txt
+Conversation → structured intent → tool use → human approval when needed → auditable response
+```
+
+This pattern shows up across healthcare, tourism, restaurants, laboratories and internal builder tools. The domain changes; the operating principle stays the same: **AI should connect to real workflows, not stay trapped in a chat box.**
 
 ---
 
@@ -40,11 +46,33 @@ Trabajo conectando flujos clínicos, datos de salud, interoperabilidad y automat
 
 | Project | Description | Stack / Theme |
 |---|---|---|
-| [`fonasa-mle-open`](https://github.com/marioSoftmedic/fonasa-mle-open) | Open access to Chilean medical exam catalogs with MCP support. | TypeScript · Health data · MCP |
-| [`marioLanding`](https://github.com/marioSoftmedic/marioLanding) | Personal portfolio and writing hub. | Astro · MDX · Content |
+| [`fonasa-mle-open`](https://github.com/marioSoftmedic/fonasa-mle-open) | Open access to Chilean medical exam catalogs with MCP server support. | TypeScript · Health data · MCP |
+| [`marioLanding`](https://github.com/marioSoftmedic/marioLanding) | Personal portfolio and writing hub for AI, healthtech and builder notes. | Astro · MDX · Content |
 | [`ai-quota-monitor`](https://github.com/marioSoftmedic/ai-quota-monitor) | macOS menu bar widget for monitoring AI service quotas. | Shell · xbar · AI tooling |
 
-> Some production projects are private because they involve healthcare operations, client workflows or regulated data. I use public repos to share patterns, tools, writing and non-sensitive case studies.
+> Many production systems are private because they involve client workflows, healthcare operations, or regulated/sensitive data. I share public repos, diagrams, synthetic examples and writing whenever the pattern can be explained safely.
+
+---
+
+## Case-study directions
+
+These are the kinds of systems I work on and write about:
+
+- 🧬 **Examya / Fhirex** — WhatsApp-first medical exam workflows, health-data normalization and interoperability pilots.
+- 🏔️ **Huillín / Estepa Patagónica** — AI reservation and guest-service automation for tourism in Puerto Natales.
+- 🍽️ **Restaurant and local commerce automation** — POS, messaging, operational follow-up and back-office workflows.
+- 🧪 **Molecular lab and bio-vigilance systems** — traceability, reporting and digital decision loops for scientific operations.
+- 🧠 **Cotocha / digital brain** — knowledge base + agents + publishing pipeline for thinking, writing and execution.
+- 🧑‍🏫 **AI education for Patagonia SMEs** — practical talks and playbooks for adopting AI without hype.
+
+---
+
+## Current focus
+
+- 🔗 **Healthcare interoperability in Chile/LatAm** — FHIR, clinical data flows, exam catalogs, auditability.
+- 🧠 **AI agents with tools** — WhatsApp, APIs, databases, documents, calendars, payments and human-in-the-loop review.
+- 🧪 **Laboratory and diagnostic automation** — reducing bottlenecks through software, traceability and structured reporting.
+- 🌎 **Patagonia as a design constraint** — building useful systems for distance, latency, seasonality and small operational teams.
 
 ---
 
@@ -58,6 +86,7 @@ Trabajo conectando flujos clínicos, datos de salud, interoperabilidad y automat
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-0f172a?style=for-the-badge&logo=supabase&logoColor=34d399" />
   <img alt="Railway" src="https://img.shields.io/badge/Railway-0f172a?style=for-the-badge&logo=railway&logoColor=white" />
   <img alt="FHIR" src="https://img.shields.io/badge/FHIR-0f172a?style=for-the-badge&logoColor=f59e0b" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-0f172a?style=for-the-badge&logoColor=22d3ee" />
   <img alt="AI Agents" src="https://img.shields.io/badge/AI_Agents-0f172a?style=for-the-badge&logo=openai&logoColor=a78bfa" />
 </p>
 
@@ -66,10 +95,11 @@ Trabajo conectando flujos clínicos, datos de salud, interoperabilidad y automat
 ## How I think about product
 
 ```txt
-Healthcare teams do not need more isolated apps.
+Most teams do not need another isolated app.
 They need reliable systems that connect conversations, data, workflows and accountability.
 
-My work is about moving from manual coordination to AI-assisted, interoperable operations.
+The useful AI layer is not the chatbot.
+The useful AI layer is the bridge between messy human operations and structured systems.
 ```
 
 ---
@@ -83,5 +113,5 @@ My work is about moving from manual coordination to AI-assisted, interoperable o
 ---
 
 <p align="center">
-  <sub>Building from Puerto Natales, Chile · Healthtech · AI · Interoperability · Patagonia</sub>
+  <sub>Building from Puerto Natales, Chile · Healthtech · AI Agents · Interoperability · Patagonia SMEs · Lab Systems</sub>
 </p>
